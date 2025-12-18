@@ -1,0 +1,5 @@
+<odoo>
+    <menuitem id="menu_school_root" name="Elementary School" sequence="10"/>
+    <menuitem id="menu_school_data" name="Data" parent="menu_school_root" sequence="10"/>
+
+</odoo>

@@ -1,0 +1,51 @@
+<odoo>
+    <record id="view_school_classroom_tree" model="ir.ui.view">
+        <field name="name">school.classroom.tree</field>
+        <field name="model">school.classroom</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="classroom_id"/>
+                <field name="teacher_name"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_school_classroom_form" model="ir.ui.view">
+        <field name="name">school.classroom.form</field>
+        <field name="model">school.classroom</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title">
+                        <label for="classroom_id" string="Classroom"/>
+                        <h1>
+                            <div class="d-flex">
+                                <field class="text-break" name="classroom_id" readonly="True"/>
+                            </div>
+                        </h1>
+                    </div>
+                    <group>
+                          <field name="name"/>
+                        <field name="academic_year"/>
+                        <field name="term"/>
+                        <field name="teacher_name"/>
+                    </group>
+                    <notebook>
+                        <page string="Mata Pelajaran">
+                            <list editable="bottom">
+                            <field name="subject_ids" />
+                            </list>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+     <record id="action_school_classroom" model="ir.actions.act_window">
+        <field name="name">Classrooms</field>
+        <field name="res_model">school.classroom</field>
+        <field name="view_mode">list,form</field>
+    </record>
+        <menuitem id="menu_school_classroom" name="Classrooms" parent="menu_school_data" action="action_school_classroom"/>
+
+</odoo>

@@ -1,0 +1,6 @@
+"id","name","model_id:id","group_id:id","perm_read","perm_write","perm_create","perm_unlink"
+access_student,access_student,model_school_student,,1,1,1,1
+access_classroom,access_classroom,model_school_classroom,,1,1,1,1
+access_subject,access_subject,model_school_subject,,1,1,1,1
+access_report_card,access_report_card,model_school_report_card,,1,1,1,1
+access_school_report_card,access_school_report_card,model_school_report_card_line,,1,1,1,1

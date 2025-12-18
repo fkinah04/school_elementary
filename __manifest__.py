@@ -1,0 +1,20 @@
+{
+    'name': 'Elementary School Management',
+    'version': '1.0',
+    'summary': 'Manajemen sekolah dasar: siswa, kelas, mata pelajaran, raport',
+    'description': 'Modul untuk mengelola data siswa, kelas, mata pelajaran, dan laporan hasil belajar di sekolah dasar.',
+    'author': 'Fitri Sakinah',
+    'category': 'Education',
+    # 'depends': ['base'],
+    'data': [
+        'security/ir.model.access.csv',
+        'data/sequence.xml',
+        'menu.xml',
+        'view/student.xml',
+        'view/classroom.xml',
+        'view/subject.xml',
+        'view/report_card.xml',
+        'report/report_card_report.xml',
+        'report/report_card_template.xml',
+    ],
+}
